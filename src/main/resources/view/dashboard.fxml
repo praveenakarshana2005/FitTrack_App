@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.DashboardController"
+            prefWidth="800" prefHeight="600">
+
+    <VBox spacing="15" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10">
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+
+        <!-- Welcome & BMI -->
+        <Label fx:id="lblWelcome" text="Welcome, User!" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+        <Label fx:id="lblBMI" text="BMI: --" style="-fx-font-size: 16px;"/>
+
+        <!-- Buttons -->
+        <HBox spacing="10">
+            <Button fx:id="btnAddWorkout" text="Add Workout" onAction="#openAddWorkout" prefWidth="120"/>
+            <Button text="Progress" onAction="#openProgress" prefWidth="120"/>
+            <Button text="Goals" onAction="#openGoals" prefWidth="120"/>
+        </HBox>
+
+        <!-- Calories Bar Chart -->
+        <BarChart fx:id="workoutChart" prefHeight="400" prefWidth="780">
+            <xAxis>
+                <CategoryAxis label="Date"/>
+            </xAxis>
+            <yAxis>
+                <NumberAxis label="Calories"/>
+            </yAxis>
+        </BarChart>
+    </VBox>
+</AnchorPane>

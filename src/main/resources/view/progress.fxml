@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.ProgressController"
+            prefWidth="600" prefHeight="420" styleClass="root">
+    <children>
+        <VBox spacing="8" layoutX="12" layoutY="12" prefWidth="575">
+            <Label text="Progress" styleClass="title"/>
+            <HBox spacing="8">
+                <DatePicker fx:id="dpDate"/>
+                <TextField fx:id="txtWeight" promptText="Weight (kg)"/>
+                <TextField fx:id="txtBodyFat" promptText="Body Fat % (optional)"/>
+                <Button text="Save" onAction="#saveProgress"/>
+            </HBox>
+            <Label fx:id="lblMessage"/>
+            <LineChart fx:id="lineChart" prefHeight="320">
+                <xAxis>
+                    <CategoryAxis />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis />
+                </yAxis>
+            </LineChart>
+        </VBox>
+    </children>
+</AnchorPane>

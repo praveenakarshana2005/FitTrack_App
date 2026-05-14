@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.LoginController"
+            prefWidth="420" prefHeight="270" styleClass="root">
+    <children>
+        <VBox spacing="10" layoutX="40" layoutY="20" prefWidth="340">
+            <Label text="FitTrack" styleClass="title"/>
+            <TextField fx:id="txtUsername" promptText="Username" />
+            <PasswordField fx:id="txtPassword" promptText="Password" />
+            <HBox spacing="10">
+                <Button text="Login" onAction="#login" />
+                <Button text="Register" onAction="#register" />
+            </HBox>
+            <Label fx:id="lblMessage" />
+        </VBox>
+    </children>
+</AnchorPane>

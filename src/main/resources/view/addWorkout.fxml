@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.WorkoutController"
+            prefWidth="360" prefHeight="300" styleClass="root">
+    <children>
+        <VBox spacing="8" layoutX="16" layoutY="12" prefWidth="330">
+            <Label text="Add Workout" styleClass="title"/>
+            <TextField fx:id="txtExercise" promptText="Exercise (e.g., Running)"/>
+            <TextField fx:id="txtCategory" promptText="Category (Cardio/Strength)"/>
+            <TextField fx:id="txtDuration" promptText="Duration (minutes)"/>
+            <TextField fx:id="txtCalories" promptText="Calories"/>
+            <DatePicker fx:id="datePicker"/>
+            <HBox spacing="8">
+                <Button text="Save" onAction="#save"/>
+                <Button text="Cancel" onAction="#cancel"/>
+            </HBox>
+            <Label fx:id="lblMessage"/>
+        </VBox>
+    </children>
+</AnchorPane>

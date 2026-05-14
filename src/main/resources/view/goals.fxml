@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.GoalController"
+            prefWidth="420" prefHeight="420" styleClass="root">
+    <children>
+        <VBox spacing="8" layoutX="12" layoutY="12" prefWidth="390">
+            <Label text="Goals" styleClass="title"/>
+            <TextField fx:id="txtDescription" promptText="Goal description"/>
+            <DatePicker fx:id="dpTarget"/>
+            <HBox spacing="8">
+                <Button text="Add" onAction="#addGoal"/>
+                <Button text="Mark Achieved" onAction="#markAchieved"/>
+            </HBox>
+            <Label fx:id="lblMessage"/>
+            <ListView fx:id="lvGoals" prefHeight="280"/>
+        </VBox>
+    </children>
+</AnchorPane>
